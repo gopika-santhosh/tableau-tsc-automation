@@ -1,0 +1,15 @@
+# Secret credentials
+.env
+
+# Python virtual environment
+.venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Tableau extract files
+*.hyper
+
+# macOS files
+.DS_Store
